@@ -1,0 +1,5 @@
+name: "100x"
+title: "100x"
+description: "Use when the owner types 100x, with or without a brief, or asks for a prototype worth keeping. Runs one thread from brief to a finished, reviewed, screenshot-proven prototype with a report. A message that starts with 100x is a brief to build, even when the brief holds the name of a mode below as a word, as in '100x a status page'. Number phrases in the brief set the run: 3 versions, for 10 hours, 5 rounds of judging, max 5 subagents. The other modes are skills of their own: 100x-mockup, 100x-wrapup, 100x-overnight, 100x-report, 100x-setup, 100x-continue, 100x-judge, 100x-grind, 100x-solo, 100x-status, 100x-adhd, 100x-bakeoff. Spends effort on visuals, features and the one thing that matters."
+category: "Work and knowledge"
+include_in_prompt: false

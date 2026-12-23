@@ -1,0 +1,5 @@
+name: "100x_wrapup"
+title: "100x-wrapup"
+description: "Use for /100x-wrapup, or when a deadline is close and a project must just work: 'wrap it up', 'I have until 5pm'. The main path runs from a clean start, everything unfinished is hidden or removed cleanly, and a short note says what is what. No new features."
+category: "Work and knowledge"
+include_in_prompt: false

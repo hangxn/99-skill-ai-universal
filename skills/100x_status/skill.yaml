@@ -1,0 +1,5 @@
+name: "100x_status"
+title: "100x-status"
+description: "Use for /100x-status, or when the owner asks where a 100x project is at: 'where are we at', 'explain where this run is'. Answers in at most six lines: stage, done, next, risks, and the one thing waiting on the owner. Nothing builds. Not for git status, build status or the status of any tool but a 100x run."
+category: "Work and knowledge"
+include_in_prompt: false

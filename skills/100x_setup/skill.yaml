@@ -1,0 +1,5 @@
+name: "100x_setup"
+title: "100x-setup"
+description: "Use for /100x-setup, or when the owner wants to choose the models, effort or judge for 100x, or a 100x doctor check says settings are missing. Asks one question, 'which models do which job', sorts the answer into jobs and saves it."
+category: "Work and knowledge"
+include_in_prompt: false

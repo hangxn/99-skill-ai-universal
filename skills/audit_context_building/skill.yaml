@@ -1,0 +1,5 @@
+name: "audit_context_building"
+title: "audit-context-building"
+description: "Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. Use when starting an audit, threat model, or architecture review on unfamiliar code, and before any vulnerability-hunting pass."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "100x_mockup"
+title: "100x-mockup"
+description: "Use for /100x-mockup, or when the owner wants to see an idea as running code fast: 'mock it up', 'just show me'. Only the moment has to work. It runs no judges, takes about 15 minutes and ends UNREVIEWED, and says so on its card and in the final message."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "100x_overnight"
+title: "100x-overnight"
+description: "Use for /100x-overnight, or when the owner is leaving and wants finished prototypes waiting: 'while I sleep', 'I'm leaving', 'build these tonight', several briefs at once. Sets the clock, arms the watchdog, runs one brief here or one child per brief, and ends with the report ranking."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "caveman"
+title: "Caveman"
+description: "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, caveman mode, talk like caveman, be brief, or less tokens. Stays on until the user says stop caveman or normal mode."
+category: "Communication"
+include_in_prompt: true

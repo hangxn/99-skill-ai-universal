@@ -1,0 +1,5 @@
+name: "100x_judge"
+title: "100x-judge"
+description: "Use for /100x-judge, or when the owner wants a second model to judge what 100x already built: 'judge it', 'is this ready to ship'. Runs judge rounds, triage and fixes, and builds nothing new. Stage 6 of a normal build runs these same rounds."
+category: "Work and knowledge"
+include_in_prompt: false
