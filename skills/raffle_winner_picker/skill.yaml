@@ -1,0 +1,5 @@
+name: "raffle_winner_picker"
+title: "Raffle Winner Picker"
+description: "Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with transparency."
+category: "Personal planning"
+include_in_prompt: false

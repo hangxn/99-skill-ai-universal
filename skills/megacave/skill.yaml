@@ -1,0 +1,5 @@
+name: "megacave"
+title: "Megacave"
+description: "Caveman in Classical Chinese: \u6587\u8a00\u6587 register, far fewer characters, technical terms verbatim. Invoke only with /megacave or /caveman wenyan. Stays on until \"stop caveman\" or \"normal mode\"."
+category: "Communication"
+include_in_prompt: true

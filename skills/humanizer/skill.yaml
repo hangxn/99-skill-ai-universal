@@ -1,0 +1,5 @@
+name: "humanizer"
+title: "Humanizer"
+description: "Rewrite AI-sounding text so it reads like the writer wrote it, without changing what it says; use when the user asks to humanize a draft, or when editing or reviewing prose for AI tells such as filler, inflated claims, forced triads, dashes everywhere, or stock AI words."
+category: "Writing"
+include_in_prompt: true
