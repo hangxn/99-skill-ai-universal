@@ -1,0 +1,5 @@
+name: "superpowers_requesting_code_review"
+title: "requesting-code-review"
+description: "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+category: "Work and knowledge"
+include_in_prompt: false

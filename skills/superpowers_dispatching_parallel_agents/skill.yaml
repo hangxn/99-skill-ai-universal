@@ -1,0 +1,5 @@
+name: "superpowers_dispatching_parallel_agents"
+title: "dispatching-parallel-agents"
+description: "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
+category: "Work and knowledge"
+include_in_prompt: false

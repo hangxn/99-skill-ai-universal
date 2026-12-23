@@ -1,0 +1,5 @@
+name: "twitter_algorithm_optimizer"
+title: "Twitter Algorithm Optimizer"
+description: "Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit user tweets to improve engagement and visibility based on how the recommendation system ranks content."
+category: "Communication"
+include_in_prompt: false

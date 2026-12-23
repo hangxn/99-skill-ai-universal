@@ -1,0 +1,5 @@
+name: "superpowers_executing_plans"
+title: "executing-plans"
+description: "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no subagent tool is available"
+category: "Work and knowledge"
+include_in_prompt: false

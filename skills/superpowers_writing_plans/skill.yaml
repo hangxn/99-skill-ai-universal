@@ -1,0 +1,5 @@
+name: "superpowers_writing_plans"
+title: "writing-plans"
+description: "Use when you have a spec or requirements for a multi-step task, before touching code"
+category: "Work and knowledge"
+include_in_prompt: false

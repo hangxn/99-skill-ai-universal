@@ -1,0 +1,5 @@
+name: "tailored_resume_generator"
+title: "Tailored Resume Generator"
+description: "Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances"
+category: "Work and knowledge"
+include_in_prompt: false

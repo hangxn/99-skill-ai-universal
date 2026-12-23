@@ -1,0 +1,5 @@
+name: "superpowers_test_driven_development"
+title: "test-driven-development"
+description: "Use when implementing any feature or bugfix, before writing implementation code"
+category: "Work and knowledge"
+include_in_prompt: false
